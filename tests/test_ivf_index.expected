@@ -1,0 +1,15 @@
+Table 'items' created.
+3 row(s) inserted.
+Index 'idx_emb' (IVF) created on items(emb), built seg0, 3 rows.
+Index 'idx_emb' is already up to date (snapXXXX).
++----+--------------------+
+| id | dist               |
++----+--------------------+
+| 1  | 0                  |
+| 2  | 1.4142135623730951 |
+| 3  | 1.4142135623730951 |
++----+--------------------+
+(3 rows)
+
+Table(s) dropped: items
+Bye!

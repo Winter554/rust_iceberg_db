@@ -1,0 +1,16 @@
+Table 'src' created.
+3 row(s) inserted.
+Table 'dst' created.
+3 row(s) inserted.
++----+-------+-----+
+| id | name  | val |
++----+-------+-----+
+| 1  | Alice | 10  |
+| 2  | Bob   | 20  |
+| 3  | Carol | 10  |
++----+-------+-----+
+(3 rows)
+
+Table(s) dropped: src
+Table(s) dropped: dst
+Bye!

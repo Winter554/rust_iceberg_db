@@ -1,0 +1,20 @@
+Table 'items' created.
+2 row(s) inserted.
+Index 'idx_value' (BTREE) created on items(value), built seg0, 2 rows.
+Index 'idx_value' is already up to date (snapXXXX).
+Empty statement.
+1 row(s) inserted.
+Index 'idx_value' built (incremental, seg1, 1 rows, 1 new files).
+Empty statement.
+VACUUM INDEX: 1 orphan file(s) removed from items.
+Empty statement.
++----+-------+
+| id | value |
++----+-------+
+| 2  | 200   |
+| 2  | 200   |
++----+-------+
+(2 rows)
+
+Table(s) dropped: items
+Bye!

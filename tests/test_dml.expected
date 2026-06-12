@@ -1,0 +1,31 @@
+Table 'users' created.
+3 row(s) inserted.
++----+-------+-----+
+| id | name  | age |
++----+-------+-----+
+| 1  | Alice | 30  |
+| 2  | Bob   | 20  |
+| 3  | Carol | 25  |
++----+-------+-----+
+(3 rows)
+
+1 row(s) deleted.
++----+-------+-----+
+| id | name  | age |
++----+-------+-----+
+| 1  | Alice | 30  |
+| 3  | Carol | 25  |
++----+-------+-----+
+(2 rows)
+
+Table updated.
++----+-------+-----+
+| id | name  | age |
++----+-------+-----+
+| 1  | Alice | 31  |
+| 3  | Carol | 25  |
++----+-------+-----+
+(2 rows)
+
+Table(s) dropped: users
+Bye!

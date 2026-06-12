@@ -1,0 +1,76 @@
+Empty statement.
+Table 't_nonstd' created.
+3 row(s) inserted.
+Empty statement.
+Index 'my_custom_btree' (BTREE) created on t_nonstd(id), built seg0, 3 rows.
+Empty statement.
+Query Plan:
+├── Type: SELECT
+├── Table: t_nonstd
+├── Columns: id, val
+├── Access: Index Scan
+│   └── Index: my_custom_btree (BTREE)
+│   └── Condition: id = ?
+├── Filter: id = 1
+
+Empty statement.
++----+-----+
+| id | val |
++----+-----+
+| 1  | a   |
+| 1  | a   |
++----+-----+
+(2 rows)
+
++----+-----+
+| id | val |
++----+-----+
+| 3  | c   |
+| 3  | c   |
++----+-----+
+(2 rows)
+
+Empty statement.
+Query Plan:
+├── Type: SELECT
+├── Table: t_nonstd
+├── Columns: id, val
+├── Access: Index Scan
+│   └── Index: my_custom_btree (BTREE)
+│   └── Condition: id BETWEEN ? AND ?
+├── Filter: id > 1 AND id < 3
+
++----+-----+
+| id | val |
++----+-----+
+| 2  | b   |
+| 2  | b   |
++----+-----+
+(2 rows)
+
+Empty statement.
+Query Plan:
+├── Type: SELECT
+├── Table: t_nonstd
+├── Columns: id, val
+├── Access: Full Table Scan
+│   └── Reason: no WHERE clause to leverage index
+
+Empty statement.
+Index: my_custom_btree (type=BTREE, uuid=XXXX)
+  registry: /tmp/ice_test/warehouse/default/t_nonstd/indices/index_metadata_snapXXXX_v1.puffin (XXXX bytes)
+  ├── seg0 snapXXXX rows=3 entries=3 size=XXXXB
+  │   covers:1
+  └── total: 1 segments, 3 rows, 3 entries, 1 data files covered
+Empty statement.
+Table: t_nonstd
+字段ID   列名                   类型
+------ -------------------- ------------
+1      id                   INT
+2      val                  STRING
+
+Indexes:
+  my_custom_btree (BTREE) snapXXXX rows=3 entries=3
+2 index file(s) deleted.
+Table(s) dropped: t_nonstd
+Bye!

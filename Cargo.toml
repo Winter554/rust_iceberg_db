@@ -1,0 +1,25 @@
+[workspace]
+members = ["crates/index_core", "crates/ice_index"]
+
+[package]
+name = "rust_iceberg_db"
+version = "0.1.0"
+edition = "2024"
+description = "A simple local database built on Apache Iceberg"
+
+[dependencies]
+index_core = { path = "crates/index_core" }
+iceberg = "0.9"
+tokio = { version = "1", features = ["full"] }
+sqlparser = "0.61"
+rustyline = { version = "15", features = ["derive"] }
+arrow = "57"
+arrow-ord = "57"
+arrow-select = "57"
+parquet = "57"
+futures = "0.3"
+uuid = { version = "1", features = ["v4"] }
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"

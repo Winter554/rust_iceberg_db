@@ -1,0 +1,5 @@
+/target
+/warehouse
+.iceberg_db_history
+/crates/*/target
+CLAUDE.md

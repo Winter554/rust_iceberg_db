@@ -1,0 +1,25 @@
+CREATE TABLE t (id INT, name STRING, val INT);
+INSERT INTO t VALUES (1, 'a', 10), (2, 'b', 20), (3, 'a', 30), (4, 'b', 40);
+
+-- 简单聚合
+SELECT COUNT(*), SUM(val), AVG(val), MIN(val), MAX(val) FROM t;
+
+-- GROUP BY
+SELECT name, COUNT(*), SUM(val) FROM t GROUP BY name;
+
+-- ORDER BY
+SELECT * FROM t ORDER BY val DESC;
+SELECT * FROM t ORDER BY val ASC;
+SELECT * FROM t ORDER BY name, val;
+
+-- ORDER BY + WHERE
+SELECT * FROM t WHERE val > 15 ORDER BY val DESC;
+
+-- ORDER BY + LIMIT
+SELECT * FROM t ORDER BY val DESC LIMIT 2;
+
+-- TRUNCATE
+TRUNCATE TABLE t;
+SELECT COUNT(*) FROM t;
+DROP TABLE t;
+\q

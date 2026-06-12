@@ -1,0 +1,14 @@
+Empty statement.
+Empty statement.
+Table 'ckpt' created.
+2 row(s) inserted.
+Index 'idx_val' (BTREE) created on ckpt(val), built seg0, 2 rows.
+Index 'idx_val' is already up to date (snapXXXX).
+Empty statement.
+Empty statement.
+1 row(s) inserted.
+Empty statement.
+Index 'idx_val' built (incremental, seg1, 1 rows, 1 new files).
+Empty statement.
+Table(s) dropped: ckpt
+Bye!

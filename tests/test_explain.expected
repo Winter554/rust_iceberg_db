@@ -1,0 +1,34 @@
+Query Plan:
+├── Type: SELECT
+├── Table: users
+├── ⚠ Table does not exist
+├── Columns: *
+├── Access: Full Table Scan
+│   └── Reason: no matching index for filter condition
+├── Filter: age > 20
+├── Sort: name ASC
+├── Limit: true
+
+Query Plan:
+├── Type: INSERT
+├── Target: users
+├── ⚠ Table does not exist
+├── Source: VALUES (1 rows)
+└── Strategy: Copy-on-Write
+
+Query Plan:
+├── Type: DELETE
+├── Table: users
+├── ⚠ Table does not exist
+├── Filter: x = 1
+└── Strategy: Full table rewrite (CoW)
+
+Query Plan:
+├── Type: UPDATE
+├── Table: users
+├── ⚠ Table does not exist
+├── Set: age = 99
+├── Filter: name = 'X'
+└── Strategy: Full table rewrite (CoW)
+
+Bye!

@@ -1,0 +1,22 @@
+Table 'orders' created.
+3 row(s) inserted.
+Index 'idx_cust_status' built (full, seg0, 3 rows, 1 new files).
++----+---------+---------+--------+
+| id | cust_id | status  | amount |
++----+---------+---------+--------+
+| 1  | 100     | done    | 50     |
+| 2  | 100     | pending | 30     |
+| 3  | 200     | done    | 80     |
++----+---------+---------+--------+
+(3 rows)
+
++----+---------+---------+--------+
+| id | cust_id | status  | amount |
++----+---------+---------+--------+
+| 1  | 100     | done    | 50     |
+| 2  | 100     | pending | 30     |
++----+---------+---------+--------+
+(2 rows)
+
+Table(s) dropped: orders
+Bye!

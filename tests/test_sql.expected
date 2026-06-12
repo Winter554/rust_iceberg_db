@@ -1,0 +1,11 @@
+Table 'users' created.
+1 row(s) inserted.
++----+------+-----+
+| id | name | age |
++----+------+-----+
+| 5  | Eve  | 22  |
++----+------+-----+
+(1 row)
+
+Table(s) dropped: users
+Bye!

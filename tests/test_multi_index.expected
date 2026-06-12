@@ -1,0 +1,87 @@
+Empty statement.
+Table 'products' created.
+3 row(s) inserted.
+Empty statement.
+Index 'idx_price' (BTREE) created on products(price), built seg0, 3 rows.
+Index 'idx_stock' (BTREE) created on products(stock), built seg0, 3 rows.
+Empty statement.
+Index 'idx_price' is already up to date (snapXXXX).
+Index 'idx_stock' is already up to date (snapXXXX).
+Empty statement.
+Query Plan:
+├── Type: SELECT
+├── Table: products
+├── Columns: id, name, price, stock
+├── Access: Index Scan
+│   └── Index: idx_price (BTREE)
+│   └── Condition: price = ?
+├── Filter: price = 100
+
+Query Plan:
+├── Type: SELECT
+├── Table: products
+├── Columns: id, name, price, stock
+├── Access: Index Scan
+│   └── Index: idx_stock (BTREE)
+│   └── Condition: stock = ?
+├── Filter: stock = 30
+
+Empty statement.
++----+-------+-------+-------+
+| id | name  | price | stock |
++----+-------+-------+-------+
+| 1  | Apple | 100   | 50    |
+| 1  | Apple | 100   | 50    |
++----+-------+-------+-------+
+(2 rows)
+
++----+--------+-------+-------+
+| id | name   | price | stock |
++----+--------+-------+-------+
+| 2  | Banana | 80    | 30    |
+| 2  | Banana | 80    | 30    |
++----+--------+-------+-------+
+(2 rows)
+
+Empty statement.
++----+--------+-------+-------+
+| id | name   | price | stock |
++----+--------+-------+-------+
+| 2  | Banana | 80    | 30    |
++----+--------+-------+-------+
+(1 row)
+
+Empty statement.
+Index: idx_stock (type=BTREE, uuid=XXXX)
+  registry: /tmp/ice_test/warehouse/default/products/indices/index_metadata_snapXXXX_v2.puffin (XXXX bytes)
+  ├── seg0 snapXXXX rows=3 entries=3 size=XXXXB
+  │   covers:1
+  ├── seg0 snapXXXX rows=3 entries=3 size=XXXXB
+  │   covers:1
+  └── total: 2 segments, 6 rows, 6 entries, 2 data files covered
+Index: idx_price (type=BTREE, uuid=XXXX)
+  registry: /tmp/ice_test/warehouse/default/products/indices/index_metadata_snapXXXX_v2.puffin (XXXX bytes)
+  ├── seg0 snapXXXX rows=3 entries=3 size=XXXXB
+  │   covers:1
+  ├── seg0 snapXXXX rows=3 entries=3 size=XXXXB
+  │   covers:1
+  └── total: 2 segments, 6 rows, 6 entries, 2 data files covered
+Empty statement.
+Table: products
+字段ID   列名                   类型
+------ -------------------- ------------
+1      id                   INT
+2      name                 STRING
+3      price                INT
+4      stock                INT
+
+Indexes:
+  idx_stock (BTREE) snapXXXX rows=3 entries=3
+  idx_stock (BTREE) snapXXXX rows=3 entries=3
+  idx_price (BTREE) snapXXXX rows=3 entries=3
+  idx_price (BTREE) snapXXXX rows=3 entries=3
+Empty statement.
+3 index file(s) deleted.
+1 index file(s) deleted.
+Table(s) dropped: products
+Bye!

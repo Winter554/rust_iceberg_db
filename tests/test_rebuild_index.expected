@@ -1,0 +1,27 @@
+Table 'products' created.
+3 row(s) inserted.
+Index 'idx_price' (BTREE) created on products(price), built seg0, 3 rows.
+Index 'idx_price' is already up to date (snapXXXX).
+Empty statement.
+Index 'idx_price' rebuilt (3 rows, checkpoint set).
+Empty statement.
++----+--------+-------+
+| id | name   | price |
++----+--------+-------+
+| 2  | Gadget | 20    |
+| 2  | Gadget | 20    |
++----+--------+-------+
+(2 rows)
+
++----+--------+-------+
+| id | name   | price |
++----+--------+-------+
+| 2  | Gadget | 20    |
+| 3  | Thing  | 30    |
+| 2  | Gadget | 20    |
+| 3  | Thing  | 30    |
++----+--------+-------+
+(4 rows)
+
+Table(s) dropped: products
+Bye!
