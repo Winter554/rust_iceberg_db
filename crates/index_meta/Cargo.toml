@@ -1,0 +1,43 @@
+[package]
+name = "index_meta"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Core Iceberg SDK
+iceberg = "0.9"
+
+# Async trait support
+async-trait = "0.1"
+
+# Serialization (IndexMetadata as JSON in Puffin blobs)
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Byte buffers
+bytes = "1"
+
+# UUID for index identification
+uuid = { version = "1", features = ["v4"] }
+
+# Futures/streams for async data processing
+futures = "0.3"
+
+# Arrow for RecordBatch serialization in index data
+arrow-array = "57"
+arrow-schema = "57"
+arrow-ipc = "57"
+arrow-select = "57"
+
+# Compression (zstd for blob compression)
+zstd = "0.13"
+
+# Tracing
+tracing = "0.1"
+
+# Error derive
+thiserror = "2"
+
+[dev-dependencies]
+tempfile = "3"
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }

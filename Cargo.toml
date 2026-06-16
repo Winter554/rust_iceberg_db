@@ -1,5 +1,5 @@
 [workspace]
-members = ["crates/index_core", "crates/ice_index"]
+members = ["crates/index_core", "crates/ice_index", "crates/index_meta"]
 
 [package]
 name = "rust_iceberg_db"
